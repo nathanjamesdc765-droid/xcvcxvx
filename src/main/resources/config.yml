@@ -1,0 +1,93 @@
+# ---------------------------------------------------------------
+# DonutLarp configuration
+# ---------------------------------------------------------------
+
+# Natural generation: random bases appear in freshly generated chunks.
+natural:
+  enabled: true
+  worlds: []                    # empty = every normal (overworld) world
+  chance-per-new-chunk: 0.01    # ~1 base per 100 new chunks
+  min-distance-from-spawn: 100
+  min-distance-between-bases: 150
+  max-slope: 4                  # skip spots where the ground varies more than this
+  # Relative chance of each base type (0 disables a type)
+  type-weights:
+    DIRT_HUT: 40
+    COBBLE_BUNKER: 28
+    UNDERGROUND_STASH: 14
+    OBSIDIAN_VAULT: 12
+    QUARTZ_MANSION: 6
+
+# Random mobs left "guarding" each base (0..max are spawned inside)
+guards:
+  max: 2
+  types:
+    - ZOMBIE
+    - SKELETON
+
+# Owner names used on the signs. Leave empty to generate random ones
+# like "SweatyKing420" or "xXDarkGamer".
+names: []
+
+# How many item stacks go in each container of a given tier
+tiers:
+  starter:
+    min: 3
+    max: 7
+  mid:
+    min: 6
+    max: 12
+  rich:
+    min: 10
+    max: 20
+
+# Loot format:  MATERIAL:minAmount-maxAmount:weight   (higher weight = more common)
+loot:
+  starter:
+    - "COBBLESTONE:16-64:25"
+    - "OAK_LOG:8-32:20"
+    - "BREAD:3-10:18"
+    - "COOKED_BEEF:4-12:16"
+    - "COAL:8-32:16"
+    - "IRON_INGOT:2-8:14"
+    - "TORCH:16-64:14"
+    - "STONE_PICKAXE:1-1:8"
+    - "IRON_SWORD:1-1:5"
+    - "DIAMOND:1-2:2"
+  mid:
+    - "IRON_INGOT:8-32:20"
+    - "GOLD_INGOT:4-16:14"
+    - "DIAMOND:2-8:10"
+    - "EMERALD:4-16:10"
+    - "OBSIDIAN:4-16:12"
+    - "EXPERIENCE_BOTTLE:8-32:10"
+    - "GOLDEN_CARROT:8-32:10"
+    - "COOKED_BEEF:16-48:12"
+    - "ENDER_PEARL:2-8:8"
+    - "GOLDEN_APPLE:1-3:6"
+    - "TNT:8-32:6"
+    - "DIAMOND_PICKAXE:1-1:3"
+    - "DIAMOND_SWORD:1-1:3"
+    - "ARROW:32-64:6"
+    - "SHIELD:1-1:4"
+  rich:
+    - "DIAMOND:8-32:18"
+    - "DIAMOND_BLOCK:1-4:8"
+    - "EMERALD:16-48:10"
+    - "GOLD_BLOCK:2-8:8"
+    - "NETHERITE_SCRAP:2-8:7"
+    - "NETHERITE_INGOT:1-3:4"
+    - "ENCHANTED_GOLDEN_APPLE:1-3:3"
+    - "GOLDEN_APPLE:4-16:8"
+    - "ENDER_PEARL:8-16:8"
+    - "END_CRYSTAL:2-8:4"
+    - "TOTEM_OF_UNDYING:1-1:4"
+    - "ELYTRA:1-1:1"
+    - "FIREWORK_ROCKET:32-64:8"
+    - "EXPERIENCE_BOTTLE:32-64:8"
+    - "OBSIDIAN:16-64:10"
+    - "TNT:32-64:6"
+    - "NETHERITE_SWORD:1-1:2"
+    - "NETHERITE_PICKAXE:1-1:2"
+    - "BEACON:1-1:1"
+    - "NETHER_STAR:1-1:1"

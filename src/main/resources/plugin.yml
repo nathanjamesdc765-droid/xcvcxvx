@@ -1,0 +1,15 @@
+name: DonutLarp
+version: '${project.version}'
+main: com.example.donutlarp.DonutLarp
+api-version: '1.21'
+description: Spawns random player-style bases (huts, bunkers, vaults, stashes, mansions) full of loot.
+commands:
+  larp:
+    description: Manage larp bases
+    usage: /larp <spawn [type] | locate | types | reload>
+    aliases: [donutlarp]
+    permission: donutlarp.admin
+permissions:
+  donutlarp.admin:
+    description: Use all /larp subcommands
+    default: op
